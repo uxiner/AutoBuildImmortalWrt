@@ -21,7 +21,7 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES -luci-app-openclash"
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES -luci-i18n-homeproxy-zh-cn"
 # VPN
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-tailscale luci-i18n-tailscale-zh-cn"
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-n2n luci-i18n-n2n-zh-c"
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-n2n luci-i18n-n2n-zh-cn"
 # FRPC
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-frpc luci-i18n-frpc-zh-cn"
 # 分区扩容 by sirpdboy 
